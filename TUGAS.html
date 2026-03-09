@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Sistem Rekam Medis Digital</title>
+<link rel="stylesheet" href="TUGAS.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header Image -->
+    <div class="header">
+        <img src="dokter-klinik.png" alt="Tenaga Medis">
+        <h1>SISTEM REKAM MEDIS DIGITAL</h1>
+    </div>
+
+    <!-- Welcome -->
+    <div class="welcome">
+        <h2>Selamat Datang di Sistem Rekam Medis Digital</h2>
+        <p>Penyimpanan dan pengelolaan riwayat kesehatan pasien secara aman dan terintegrasi.</p>
+    </div>
+
+    <!-- Tabel Layanan -->
+    <div class="section">
+        <h3>Daftar Layanan Sistem</h3>
+
+        <table>
+            <tr>
+                <th>No</th>
+                <th>Layanan</th>
+                <th>Deskripsi</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Pendaftaran Pasien</td>
+                <td>Mencatat identitas pasien baru dan membuat nomor rekam medis.</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Rekam Medis Pasien</td>
+                <td>Menyimpan riwayat pemeriksaan, diagnosa, dan tindakan medis.</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Manajemen Dokter</td>
+                <td>Mengelola data dokter serta jadwal pelayanan kesehatan.</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <!-- Cabang / Fasilitas -->
+    <div class="section">
+        <h3>Fasilitas Kesehatan Terintegrasi</h3>
+
+        <ul>
+            <li><a href=Rumah Sakit Utama target="_blank">Rumah Sakit Utama</a></li>
+            <li><a href=Klinik Cabang Kota target="_blank">Klinik Cabang Kota target</a></li>
+            <li><a href=Puskesmas Mitra target="_blank">Pukesmas Mitra target</a></li>
+        </ul>
+    </div>
+
+    <!-- Buku Tamu -->
+    <div class="Buku-Tamu">
+        <h3>Buku Tamu Pasien</h3>
+
+       <form name="form" onsubmit="submitUser(event)">
+        <label for="nama_input" style="display: block; margin-bottom: 10px;">Masukkan Nama Anda:</label>
+        <input type="text" id="nama_input" name="nama" placeholder="Contoh: Tiara" required>
+        <input type="submit" value="Masuk">
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
